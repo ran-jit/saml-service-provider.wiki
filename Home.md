@@ -53,4 +53,4 @@ Here’s a visualization of a typical SAML transaction between a service provide
 7. With this information, you can now request the resource you're interested in again.
 8. The resource is finally returned to you!
 
-### [IdP-Configuration](https://github.com/ran-jit/saml-service-provider/wiki/IdP-Configuration)
+### [Configuration](https://github.com/ran-jit/saml-service-provider/wiki/Configuration)
