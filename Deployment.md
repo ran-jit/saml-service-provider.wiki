@@ -13,7 +13,7 @@
 </tr>
 <tr>
 <td>Assertion Consumer Service (ACS) URL</td>
-<td>{sp.url.base value}{sp.url.loginFilter value} <br/> &nbsp;&nbsp; <u>example</u>: https://sp.ranmanic.in:9000/sso/web/signin <br/> &nbsp;&nbsp; <u>sp.url.loginFilter value</u>: /sso/web/signin</td>
+<td>{sp.url.base value}{sp.url.loginFilter value} <br/> &nbsp;&nbsp; <u>example</u>: https://sp.ranmanic.in:9000/sso/web/signin<br/>&nbsp;&nbsp; <u>sp.url.loginFilter value</u>: /sso/web/signin</td>
 </tr>
 <tr>
 <td>SP initiated login URL</td>
