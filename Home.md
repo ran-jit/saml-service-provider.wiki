@@ -41,7 +41,7 @@ With SAML, you don't have to worry about typing in authentication credentials or
 | Expected NameID value format	  | Supports: EMAIL, TRANSIENT, PERSISTENT, UNSPECIFIED. default: EMAIL. |
 | Expected attributes             | Configurable.                                                        |
 
-**Service provider configuration details.. [https://github.com/ran-jit/saml-service-provider/wiki/Configuration](https://github.com/ran-jit/saml-service-provider/wiki/Configuration)**
+**Service provider configuration details.. [saml-service-provider/configuration](https://github.com/ran-jit/saml-service-provider/wiki/Configuration)**
 
 ### How It Works
 
