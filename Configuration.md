@@ -41,3 +41,5 @@ This section includes topics about configuring the service provider inside [appl
 | saml.idp.metadata.filePath | metadata file location. <br/>&nbsp;&nbsp; _<u>example</u>: /Users/ranmanic/ping-idp.xml [or] https://sp.ranmanic.in/sso/exchange/data_ |
 | saml.idp.metadata.trust-check | metadata truest check. <br/>&nbsp;&nbsp; _<u>note</u>: If certificate is expired make it to 'false'. But recommended value is 'true'_ |
 | saml.idp.metadata.type | metadata file resource type. <br/>&nbsp;&nbsp; _<u>supported values</u>: FILE, URL_ |
+
+* **Service provider deployment instructions.. [saml-service-provider/deployment](https://github.com/ran-jit/saml-service-provider/wiki/Deployment)**
