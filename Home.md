@@ -46,6 +46,8 @@ With SAML, you don't have to worry about typing in authentication credentials or
 ### How It Works
 
 Here’s a visualization of a typical SAML transaction between a service provider and an identity provider.
+<br /><br />
+![saml-sp-transaction](https://github.com/ran-jit/saml-service-provider/blob/master/src/main/resources/saml-sp-transaction.jpg)
 1. User try to access the resource on the server, which in SAML terminology is a service provider. The service provider in turn checks to see if you're already authenticated within the system. If you are, you skip to step 7; if you're not, the service provider starts the authentication process.
 2. Service provider determines the appropriate identity provider for you and redirects you to that provider.
 3. Your browser sends an authentication request to the SSO service; the service then identifies you.
