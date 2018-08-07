@@ -53,4 +53,4 @@ Here’s a visualization of a typical SAML transaction between a service provide
 7. With this information, you can now request the resource you're interested in again.
 8. The resource is finally returned to you!
 
-### [Configuration](https://github.com/ran-jit/saml-service-provider/wiki/Configuration)
+<p><h2 align="center"><a href="https://github.com/ran-jit/saml-service-provider/wiki/Configuration">Configuration details</a></h2></p>
