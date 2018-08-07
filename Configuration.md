@@ -21,7 +21,7 @@ This section includes topics about configuring the service provider inside [appl
 | |
 | | **Service Provider configuration** |
 | sp.entityId | service provider entity id. (_this will be changed at runtime based on the tenant identifier_) |
-| sp.nameId | name id formats. (<u>supported values</u>: EMAIL,TRANSIENT,PERSISTENT,UNSPECIFIED) <br/>&nbsp;&nbsp; _<u>default</u>: EMAIL_ <br/>&nbsp;&nbsp; _<u>note</u>: make sure values without blank spaces (like EMAIL,TRANSIENT)_ |
+| sp.nameId | name id formats. (<u>supported values</u>: EMAIL,TRANSIENT,PERSISTENT,UNSPECIFIED) <br/>&nbsp;&nbsp; _<u>default</u>: EMAIL_ <br/>&nbsp;&nbsp; _<u>note</u>: make sure values without blank spaces (EMAIL,TRANSIENT)_ |
 | sp.responseSkew | time difference between SP and IDP response. <br/>&nbsp;&nbsp; _<u>default</u>: 90 (seconds)_ |
 | |
 | | **Service Provider endpoint** |
