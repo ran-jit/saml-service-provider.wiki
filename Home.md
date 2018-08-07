@@ -41,6 +41,8 @@ With SAML, you don't have to worry about typing in authentication credentials or
 | Expected NameID value format	  | Supports: EMAIL, TRANSIENT, PERSISTENT, UNSPECIFIED. default: EMAIL. |
 | Expected attributes             | Configurable.                                                        |
 
+**Service provider configuration details.. [https://github.com/ran-jit/saml-service-provider/wiki/Configuration](https://github.com/ran-jit/saml-service-provider/wiki/Configuration)**
+
 ### How It Works
 
 Here’s a visualization of a typical SAML transaction between a service provider and an identity provider.
@@ -52,5 +54,3 @@ Here’s a visualization of a typical SAML transaction between a service provide
 6. The service provider processes this response and creates a security context for you — basically, it logs you in and then tells you where your requested resource is.
 7. With this information, you can now request the resource you're interested in again.
 8. The resource is finally returned to you!
-
-<p><h2 align="center"><a href="https://github.com/ran-jit/saml-service-provider/wiki/Configuration">Configuration details</a></h2></p>
