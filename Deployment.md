@@ -2,7 +2,7 @@
 
 * ### Local Setup
 1. Clone/download this repository. _(git clone https://github.com/ran-jit/saml-service-provider.git)_
-2. Update application.yml file. _([Reference](https://github.com/ran-jit/saml-service-provider/wiki/Configuration))_
+2. Update application.yml file. _([Refer configuration page](https://github.com/ran-jit/saml-service-provider/wiki/Configuration))_
 3. Run [ServiceProviderApplication.java](https://github.com/ran-jit/saml-service-provider/blob/master/src/main/java/service/provider/ServiceProviderApplication.java) file.
 
 * ### Accessing Service Provider
